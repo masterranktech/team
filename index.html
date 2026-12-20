@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تیم | طراحی و برنامه‌نویسی اختصاصی وب‌سایت</title>
+  <meta name="description"
+    content="طراحی و برنامه‌نویسی انواع وب‌سایت‌های شرکتی، فروشگاهی، اختصاصی و وب‌اپلیکیشن با مشاوره رایگان.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+  <!-- نوار پیشرفت اسکرول -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- پس‌زمینه زنده با گوی‌های نوری پارالاکس (برای عمق بخشیدن به شیشه مات) -->
+  <div class="ambient-scene" aria-hidden="true">
+    <div class="ambient-grid"></div>
+    <div class="orb orb-1" id="orb1"></div>
+    <div class="orb orb-2" id="orb2"></div>
+    <div class="orb orb-3" id="orb3"></div>
+  </div>
+
+  <!-- ==================== هدر جزیره‌ای مینیاتوری ==================== -->
+  <header class="header-islands" id="headerIslands">
+    <div class="container">
+      <div class="header-row">
+
+        <!-- جزیره ۱: برند -->
+        <a href="#hero" class="island island-brand">
+          <span class="brand-mark">
+            <i data-lucide="code-2"></i>
+          </span>
+          <span>تیم</span>
+        </a>
+
+        <!-- جزیره ۲: منوی مینیاتوری مرکزی -->
+        <nav class="island island-nav" id="islandNav" aria-label="منوی اصلی">
+          <span class="nav-pill-indicator" id="navPillIndicator" aria-hidden="true"></span>
+          <a href="#services" class="nav-link">خدمات ما</a>
+          <a href="#why-us" class="nav-link">چرا ما؟</a>
+          <a href="#portfolio" class="nav-link">نمونه‌کارها</a>
+          <a href="#contact" class="nav-link">تماس</a>
+        </nav>
+
+        <!-- جزیره ۳: دکمه مشاوره و منوی موبایل -->
+        <div class="island-actions">
+          <a href="#contact" class="island island-cta" aria-label="مشاوره رایگان">
+            <i data-lucide="message-circle"></i>
+            <span>مشاوره رایگان</span>
+          </a>
+          <button type="button" class="island island-menu-btn" id="menuToggle" aria-label="باز کردن منو"
+            aria-expanded="false">
+            <i data-lucide="menu"></i>
+          </button>
+        </div>
+
+      </div>
+
+      <!-- منوی جزیره‌ای موبایل -->
+      <nav class="mobile-drawer" id="mobileDrawer" aria-label="منوی موبایل">
+        <a href="#services">خدمات ما</a>
+        <a href="#why-us">چرا ما؟</a>
+        <a href="#portfolio">نمونه‌کارها</a>
+        <a href="#contact">ارتباط و مشاوره رایگان</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ==================== بخش معرفی اولیه (Hero) ==================== -->
+    <section class="hero" id="hero">
+      <div class="container">
+        <div class="hero-content" id="heroContent">
+          <div class="status-pill">
+            <span class="status-dot"></span>
+            <span>آماده پذیرش پروژه‌های جدید</span>
+          </div>
+
+          <h1 class="hero-title">
+            طراحی و برنامه‌نویسی <span class="text-gradient">انواع وب‌سایت</span> متناسب با نیاز کسب‌وکار شما
+          </h1>
+
+          <p class="hero-desc">
+            ما یک تیم برنامه‌نویسی و طراحی وب هستیم. از ایده تا اجرای نهایی، هر نوع وب‌سایتی را با کدنویسی استاندارد،
+            ظاهر مدرن و سرعت بالا می‌سازیم. برای برآورد قیمت و شروع پروژه، همین حالا مشاوره رایگان بگیرید.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">
+              <i data-lucide="message-circle"></i>
+              <span>دریافت مشاوره رایگان</span>
+            </a>
+            <a href="#portfolio" class="btn btn-glass">
+              <i data-lucide="arrow-down-left"></i>
+              <span>مشاهده نمونه‌کارها</span>
+            </a>
+          </div>
+
+          <div class="hero-highlights">
+            <div class="highlight-chip glass">
+              <i data-lucide="check-circle-2"></i>
+              <span>مشاوره کاملاً رایگان قبل از شروع</span>
+            </div>
+            <div class="highlight-chip glass">
+              <i data-lucide="check-circle-2"></i>
+              <span>اجرای انواع سایت از ساده تا اختصاصی</span>
+            </div>
+            <div class="highlight-chip glass">
+              <i data-lucide="check-circle-2"></i>
+              <span>ارتباط مستقیم و بدون واسطه</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== نوار متحرک شیشه‌ای قابلیت‌ها ==================== -->
+    <div class="marquee-wrap" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="marquee-item"><span class="marquee-dot"></span> وب‌سایت شرکتی</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> فروشگاه اینترنتی</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> وب‌اپلیکیشن اختصاصی</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> لندینگ‌پیج تبلیغاتی</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> سایت شخصی و رزومه</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> پلتفرم آموزشی و خبری</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> ریدیزاین و سئوی فنی</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> طراحی کاملاً ریسپانسیو</span>
+        <!-- تکرار برای حرکت پیوسته -->
+        <span class="marquee-item"><span class="marquee-dot"></span> وب‌سایت شرکتی</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> فروشگاه اینترنتی</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> وب‌اپلیکیشن اختصاصی</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> لندینگ‌پیج تبلیغاتی</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> سایت شخصی و رزومه</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> پلتفرم آموزشی و خبری</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> ریدیزاین و سئوی فنی</span>
+        <span class="marquee-item"><span class="marquee-dot"></span> طراحی کاملاً ریسپانسیو</span>
+      </div>
+    </div>
+
+    <!-- ==================== بخش خدمات (همه نوع وب‌سایت) ==================== -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-badge">
+            <i data-lucide="sparkles"></i>
+            <span>خدمات طراحی و برنامه‌نویسی</span>
+          </span>
+          <h2 class="section-title">هر نوع وب‌سایتی که نیاز دارید می‌سازیم</h2>
+          <p class="section-subtitle">
+            محدود به یک سبک خاص نیستیم؛ بسته به هدف و بودجه شما، مناسب‌ترین راهکار فنی و طراحی را پیاده‌سازی می‌کنیم.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="card glass glass-interactive reveal" style="--delay: 0ms;">
+            <div class="card-icon"><i data-lucide="building-2"></i></div>
+            <h3 class="card-title">وب‌سایت شرکتی و معرفی برند</h3>
+            <p class="card-text">
+              معرفی حرفه‌ای خدمات، افتخارات و راه‌های ارتباطی برای جلب اعتماد مشتریان و حضور معتبر در فضای آنلاین.
+            </p>
+          </article>
+
+          <article class="card glass glass-interactive reveal" style="--delay: 80ms;">
+            <div class="card-icon"><i data-lucide="shopping-bag"></i></div>
+            <h3 class="card-title">فروشگاه اینترنتی</h3>
+            <p class="card-text">
+              طراحی فروشگاه آنلاین با تجربه خرید سریع، سبد خرید استاندارد، پنل مدیریت ساده و اتصال به درگاه پرداخت.
+            </p>
+          </article>
+
+          <article class="card glass glass-interactive reveal" style="--delay: 160ms;">
+            <div class="card-icon"><i data-lucide="layers"></i></div>
+            <h3 class="card-title">وب‌اپلیکیشن و سیستم اختصاصی</h3>
+            <p class="card-text">
+              برنامه‌نویسی اختصاصی سامانه‌ها، داشبوردهای مدیریتی، پنل‌های کاربری و ایده‌های استارتاپی از صفر تا صد.
+            </p>
+          </article>
+
+          <article class="card glass glass-interactive reveal" style="--delay: 240ms;">
+            <div class="card-icon"><i data-lucide="rocket"></i></div>
+            <h3 class="card-title">لندینگ‌پیج و صفحه فرود</h3>
+            <p class="card-text">
+              صفحات تک‌صفحه‌ای هدفمند برای کمپین‌های تبلیغاتی، معرفی محصول یا جذب مشتری جدید با نرخ تبدیل بالا.
+            </p>
+          </article>
+
+          <article class="card glass glass-interactive reveal" style="--delay: 320ms;">
+            <div class="card-icon"><i data-lucide="user-round"></i></div>
+            <h3 class="card-title">سایت شخصی، رزومه و پورتفولیو</h3>
+            <p class="card-text">
+              ویترین اختصاصی برای نمایش نمونه‌کارها، تخصص‌ها و برند شخصی متخصصان، پزشکان، مدرسان و فریلنسرها.
+            </p>
+          </article>
+
+          <article class="card glass glass-interactive reveal" style="--delay: 400ms;">
+            <div class="card-icon"><i data-lucide="book-open"></i></div>
+            <h3 class="card-title">سایت آموزشی، خبری و ریدیزاین</h3>
+            <p class="card-text">
+              راه‌اندازی پلتفرم‌های دوره آنلاین، مجلات اینترنتی و همچنین بازطراحی، افزایش سرعت و رفع مشکلات سایت‌های
+              فعلی.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== بخش چرا ما را انتخاب کنید ==================== -->
+    <section class="section" id="why-us">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-badge">
+            <i data-lucide="badge-check"></i>
+            <span>چرا ما؟</span>
+          </span>
+          <h2 class="section-title">چرا همکاری با تیم ما انتخاب مطمئن‌تری است؟</h2>
+          <p class="section-subtitle">
+            روی کیفیت اجرا، شفافیت در روند کار و نتیجه‌ای که واقعاً برای کسب‌وکارتان کار کند تمرکز داریم.
+          </p>
+        </div>
+
+        <div class="why-grid">
+          <div class="card why-card glass glass-interactive reveal" style="--delay: 0ms;">
+            <div class="why-top">
+              <div class="why-icon"><i data-lucide="cpu"></i></div>
+              <h3 class="card-title">کدنویسی تمیز و اصولی</h3>
+            </div>
+            <p class="card-text">
+              ساختار فنی سایت به شکل استاندارد و توسعه‌پذیر نوشته می‌شود تا در آینده بدون دردسر قابل ارتقا باشد.
+            </p>
+          </div>
+
+          <div class="card why-card glass glass-interactive reveal" style="--delay: 80ms;">
+            <div class="why-top">
+              <div class="why-icon"><i data-lucide="smartphone"></i></div>
+              <h3 class="card-title">کاملاً ریسپانسیو</h3>
+            </div>
+            <p class="card-text">
+              نمایش دقیق و بی‌نقص در موبایل، تبلت و دسکتاپ تا هیچ کاربری به دلیل ظاهر نامناسب از دست نرود.
+            </p>
+          </div>
+
+          <div class="card why-card glass glass-interactive reveal" style="--delay: 160ms;">
+            <div class="why-top">
+              <div class="why-icon"><i data-lucide="gauge"></i></div>
+              <h3 class="card-title">سرعت بالا و آماده سئو</h3>
+            </div>
+            <p class="card-text">
+              بهینه‌سازی کدها، ساختار تگ‌ها و سرعت بارگذاری برای تجربه کاربری روان و دیده‌شدن بهتر در گوگل.
+            </p>
+          </div>
+
+          <div class="card why-card glass glass-interactive reveal" style="--delay: 240ms;">
+            <div class="why-top">
+              <div class="why-icon"><i data-lucide="users"></i></div>
+              <h3 class="card-title">ارتباط مستقیم بدون واسطه</h3>
+            </div>
+            <p class="card-text">
+              مستقیماً با خود برنامه‌نویس‌ها در ارتباط هستید؛ بنابراین جزئیات دقیق‌تر اجرا و اصلاحات سریع‌تر انجام
+              می‌شود.
+            </p>
+          </div>
+
+          <div class="card why-card glass glass-interactive reveal" style="--delay: 320ms;">
+            <div class="why-top">
+              <div class="why-icon"><i data-lucide="message-circle"></i></div>
+              <h3 class="card-title">قیمت‌گذاری شفاف پس از مشاوره</h3>
+            </div>
+            <p class="card-text">
+              ابتدا نیاز واقعی شما را می‌شنویم، مشاوره رایگان می‌دهیم و سپس هزینه دقیق را بدون هزینه‌های پنهان اعلام
+              می‌کنیم.
+            </p>
+          </div>
+
+          <div class="card why-card glass glass-interactive reveal" style="--delay: 400ms;">
+            <div class="why-top">
+              <div class="why-icon"><i data-lucide="life-buoy"></i></div>
+              <h3 class="card-title">همراهی و پشتیبانی پس از تحویل</h3>
+            </div>
+            <p class="card-text">
+              پس از راه‌اندازی سایت کنارتان می‌مانیم تا در استفاده، رفع ایرادهای احتمالی و توسعه‌های بعدی خیال‌تان راحت
+              باشد.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="portfolio">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-badge">
+            <i data-lucide="layers"></i>
+            <span>نمونه‌کارها</span>
+          </span>
+          <h2 class="section-title">پروژه‌های اجراشده توسط تیم ما</h2>
+          <p class="section-subtitle">
+            نمونه‌کارها بر اساس دسته‌بندی قابل فیلتر شدن هستند تا با اضافه‌شدن پروژه‌های بیشتر، مرور آن‌ها همیشه ساده و
+            مرتب بماند.
+          </p>
+        </div>
+
+        <!-- جزیره فیلتر دسته‌بندی نمونه‌کارها -->
+        <div class="portfolio-toolbar reveal">
+          <div class="filter-island glass" role="tablist" aria-label="فیلتر دسته‌بندی نمونه‌کارها">
+            <button type="button" class="filter-btn active" data-filter="all">همه</button>
+            <button type="button" class="filter-btn" data-filter="corporate">شرکتی</button>
+            <button type="button" class="filter-btn" data-filter="shop">فروشگاهی</button>
+            <button type="button" class="filter-btn" data-filter="webapp">وب‌اپلیکیشن</button>
+            <button type="button" class="filter-btn" data-filter="landing">لندینگ و شخصی</button>
+          </div>
+        </div>
+
+
+        <div class="portfolio-grid" id="portfolioGrid">
+
+          <!-- ========== نمونه‌کار شماره 1 ========== -->
+          <article class="project-card glass glass-interactive reveal" data-category="corporate">
+            <div class="project-media">
+              <img src="assets/images/berimja.png" alt="بریم جا">
+            </div>
+
+            <div class="project-body">
+              <!-- دسته‌بندی نمایشی -->
+              <span class="project-tag">وب‌سایت شرکتی</span>
+
+              <!-- اسم نمونه‌کار -->
+              <h3 class="project-title">بریم جا</h3>
+
+              <!-- توضیح کوتاه نمونه‌کار -->
+              <p class="project-desc">
+                بریم‌جا یک پلتفرم هوشمند برای جستجو و کشف کافه‌ها، رستوران‌ها و پاتوق‌هاست که با هدف ساده‌سازی انتخاب
+                کاربران و کمک به پیدا کردن مکان مناسب بر اساس سلیقه و تجربه واقعی افراد طراحی و توسعه داده شده است. این
+                وب‌سایت امکاناتی مانند جستجو و دسته‌بندی مکان‌ها، نمایش جزئیات و تصاویر، ثبت نظرات و امتیاز کاربران و
+                رابط کاربری واکنش‌گرا را ارائه می‌دهد.
+              </p>
+
+              <div class="project-footer">
+                <a href="https://berimja.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm"
+                  data-placeholder="true">
+                  <i data-lucide="external-link"></i>
+                  <span>مشاهده آنلاین</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ========== نمونه‌کار شماره 2 ========== -->
+          <article class="project-card glass glass-interactive reveal" data-category="corporate">
+            <div class="project-media">
+              <img src="assets/images/cafegarageamoohasan.png" alt="بریم جا">
+            </div>
+
+            <div class="project-body">
+              <!-- دسته‌بندی نمایشی -->
+              <span class="project-tag">وب‌سایت شرکتی</span>
+
+              <!-- اسم نمونه‌کار -->
+              <h3 class="project-title">کافه گاراژ عمو حسن</h3>
+
+              <!-- توضیح کوتاه نمونه‌کار -->
+              <p class="project-desc">
+                کافه گاراژ عمو حسن یک وب‌سایت تخصصی در حوزه خدمات خودرو و کافه است که با هدف ارائه تجربه‌ای متفاوت از
+                سرویس و نگهداری خودرو طراحی و توسعه داده شده است. این سامانه امکاناتی مانند رزرو آنلاین خدمات، انتخاب
+                تکنسین و زمان مراجعه، نمایش محصولات سازگار با خودرو، پنل کاربری، منوی کافه و مجله تخصصی خودرو را فراهم
+                می‌کند. طراحی واکنش‌گرا و مدیریت یکپارچه خدمات نیز از ویژگی‌های این پروژه است.
+              </p>
+
+              <div class="project-footer">
+                <a href="https://cafegarageamoohasan.ir" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm" data-placeholder="true">
+                  <i data-lucide="external-link"></i>
+                  <span>مشاهده آنلاین</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- پیام زمانی که در یک دسته‌بندی هنوز نمونه‌کاری ثبت نشده -->
+        <div class="portfolio-empty glass" id="portfolioEmpty" style="display: none;">
+          در این دسته‌بندی هنوز نمونه‌کاری اضافه نشده است.
+        </div>
+
+        <!-- دکمه نمایش بیشتر (وقتی بیش از ۶ نمونه‌کار اضافه کنید خودکار ظاهر می‌شود) -->
+        <div class="portfolio-more-wrap" id="portfolioMoreWrap" style="display: none;">
+          <button type="button" class="btn btn-glass" id="portfolioMoreBtn">
+            <i data-lucide="plus"></i>
+            <span>نمایش نمونه‌کارهای بیشتر</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== بنر شیشه‌ای مشاوره رایگان و استعلام قیمت ==================== -->
+    <section class="section">
+      <div class="container">
+        <div class="consultation-banner reveal">
+          <div class="consultation-info">
+            <h2>برای طراحی سایت و اطلاع از قیمت، مشاوره رایگان بگیرید</h2>
+            <p>
+              چون هزینه طراحی هر سایت به امکانات و نوع پروژه بستگی دارد، کافیست از یکی از راه‌های ارتباطی زیر پیام بدهید
+              یا تماس بگیرید تا رایگان راهنمایی‌تان کنیم و برآورد دقیق قیمت و زمان را اعلام کنیم.
+            </p>
+          </div>
+          <a href="#contact" class="btn btn-primary">
+            <i data-lucide="phone"></i>
+            <span>رفتن به راه‌های ارتباطی</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== بخش راه‌های ارتباطی (دو تلگرام، دو اینستاگرام، دو شماره تماس) ==================== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-badge">
+            <i data-lucide="message-circle"></i>
+            <span>مشاوره رایگان و تماس</span>
+          </span>
+          <h2 class="section-title">راه‌های ارتباط مستقیم با ما</h2>
+          <p class="section-subtitle">
+            از طریق تلگرام، اینستاگرام یا تماس تلفنی برای مشاوره رایگان و استعلام قیمت در ارتباط باشید.
+          </p>
+        </div>
+
+        <div class="channels-grid">
+
+          <!-- ========== جزیره تلگرام (۲ اکانت) ========== -->
+          <article class="channel-card glass glass-interactive reveal" style="--delay: 0ms;">
+            <div class="channel-head">
+              <div class="channel-badge telegram">
+                <i data-lucide="send"></i>
+              </div>
+              <div>
+                <h3 class="channel-title">تلگرام</h3>
+                <p class="channel-sub">پاسخ‌گویی سریع و ارسال جزئیات پروژه</p>
+              </div>
+            </div>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <a href="https://t.me/ae8fs" target="_blank" rel="noopener noreferrer" class="contact-link"
+                  data-placeholder="true">
+                  <span class="contact-label">تلگرام اول</span>
+                  <span class="contact-value">t.me/ae8fs</span>
+                </a>
+                <button type="button" class="copy-btn" data-copy="https://t.me/ae8fs" aria-label="کپی لینک تلگرام اول">
+                  <i data-lucide="copy"></i>
+                </button>
+              </div>
+
+              <div class="contact-item">
+                <a href="https://t.me/mrmahdi_00" target="_blank" rel="noopener noreferrer" class="contact-link"
+                  data-placeholder="true">
+                  <span class="contact-label">تلگرام دوم</span>
+                  <span class="contact-value">t.me/mrmahdi_00</span>
+                </a>
+                <button type="button" class="copy-btn" data-copy="https://t.me/mrmahdi_00"
+                  aria-label="کپی لینک تلگرام دوم">
+                  <i data-lucide="copy"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="channel-card glass glass-interactive reveal" style="--delay: 100ms;">
+            <div class="channel-head">
+              <div class="channel-badge instagram">
+                <i data-lucide="instagram"></i>
+              </div>
+              <div>
+                <h3 class="channel-title">اینستاگرام</h3>
+                <p class="channel-sub">مشاهده فعالیت‌ها و ارسال پیام در دایرکت</p>
+              </div>
+            </div>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <a href="https://instagram.com/abolfazl01110" target="_blank" rel="noopener noreferrer"
+                  class="contact-link" data-placeholder="true">
+                  <span class="contact-label">اینستاگرام اول</span>
+                  <span class="contact-value">instagram.com/abolfazl01110</span>
+                </a>
+                <button type="button" class="copy-btn" data-copy="https://instagram.com/abolfazl01110"
+                  aria-label="کپی لینک اینستاگرام اول">
+                  <i data-lucide="copy"></i>
+                </button>
+              </div>
+
+              <div class="contact-item">
+                <a href="https://instagram.com/mrmahdi_00" target="_blank" rel="noopener noreferrer"
+                  class="contact-link" data-placeholder="true">
+                  <span class="contact-label">اینستاگرام دوم</span>
+                  <span class="contact-value">instagram.com/mrmahdi_00</span>
+                </a>
+                <button type="button" class="copy-btn" data-copy="https://instagram.com/mrmahdi_00"
+                  aria-label="کپی لینک اینستاگرام دوم">
+                  <i data-lucide="copy"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="channel-card glass glass-interactive reveal" style="--delay: 200ms;">
+            <div class="channel-head">
+              <div class="channel-badge phone">
+                <i data-lucide="phone"></i>
+              </div>
+              <div>
+                <h3 class="channel-title">تماس تلفنی</h3>
+                <p class="channel-sub">مشاوره تلفنی رایگان و برآورد هزینه</p>
+              </div>
+            </div>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <a href="tel:09303637095" class="contact-link" data-placeholder="true">
+                  <span class="contact-label">شماره تماس اول</span>
+                  <span class="contact-value">09303637095</span>
+                </a>
+                <button type="button" class="copy-btn" data-copy="09303637095" aria-label="کپی شماره تماس اول">
+                  <i data-lucide="copy"></i>
+                </button>
+              </div>
+
+              <div class="contact-item">
+                <a href="tel:09392835441" class="contact-link" data-placeholder="true">
+                  <span class="contact-label">شماره تماس دوم</span>
+                  <span class="contact-value">09392835441</span>
+                </a>
+                <button type="button" class="copy-btn" data-copy="09392835441" aria-label="کپی شماره تماس دوم">
+                  <i data-lucide="copy"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== فوتر جزیره‌ای شیشه مات ==================== -->
+  <footer class="footer-wrap">
+    <div class="footer-island glass">
+      <div class="footer-brand">
+        <span class="brand-mark">
+          <i data-lucide="code-2"></i>
+        </span>
+        <span>تیم</span>
+      </div>
+
+      <p class="footer-copy">© تمامی حقوق برای «تیم» محفوظ است.</p>
+
+      <div class="footer-links">
+        <a href="#services">خدمات</a>
+        <a href="#why-us">چرا ما؟</a>
+        <a href="#portfolio">نمونه‌کارها</a>
+        <a href="#contact">تماس</a>
+        <a href="#hero" class="top-pill">
+          <i data-lucide="arrow-up"></i>
+          <span>بالا</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- پیام کوتاه وضعیت (Toast) -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- اسکریپت‌های محلی -->
+  <script src="assets/js/lucide.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
